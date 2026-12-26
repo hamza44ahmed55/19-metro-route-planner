@@ -40,7 +40,7 @@ const COPY = {
     plan: "Plan a trip", from: "From", to: "To",
     modeStops: "Fewest stops", modeChanges: "Fewest changes",
     summary: (stops, changes, minutes) =>
-      `<b>${stops}</b> stops · <b>${changes}</b> changes · about <b>${minutes}</b> minutes`,
+      `<b>${stops}</b> ${stops === 1 ? "stop" : "stops"} · <b>${changes}</b> ${changes === 1 ? "change" : "changes"} · about <b>${minutes}</b> ${minutes === 1 ? "minute" : "minutes"}`,
     board: "Board line", change: "Change to line", at: "at", ride: "ride",
     stops: (n) => (n === 1 ? "1 stop" : `${n} stops`),
     to: "to",
